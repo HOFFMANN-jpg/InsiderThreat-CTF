@@ -1,0 +1,16 @@
+# VM files (muito grande pra GitHub)
+*.ova
+*.vdi
+*.vmdk
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+hash.txt
